@@ -1,25 +1,30 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "theme": "mint",
-  "name": "Mint Starter Kit",
+  "theme": "willow",
+  "name": "Origines Technologies",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#ffffff",
+    "light": "#000000",
+    "dark": "#FBFBFD"
   },
-  "favicon": "/favicon.svg",
+  "favicon": {
+    "light": "/images/originesvg.png",
+    "dark": "/images/originesvg.png"
+  },
   "navigation": {
-    "groups": []
+    "pages": [
+      "untitled-page"
+    ]
   },
   "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
+    "light": "/images/origines_logo.png",
+    "dark": "/images/origines_logo_dark.png"
   },
   "navbar": {
     "links": [
       {
-        "label": "Support",
-        "href": "mailto:hi@mintlify.com"
+        "label": "Business Request",
+        "href": "mailto:or@origines.in"
       }
     ],
     "primary": {
@@ -42,9 +47,47 @@
   },
   "footer": {
     "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
+      "youtube": "https://www.youtube.com/@lorenzoceans",
+      "website": "https://lorenzo.com.co",
+      "instagram": "https://www.instagram.com/lorenzoceans",
+      "linkedin": "https://www.linkedin.com/in/lorenzocean/"
+    }
+  },
+  "description": "A deep technology holding  resurrect, predict and scale the forgotten science - Sicut Erat in Principio.",
+  "background": {
+    "color": {
+      "light": "#FBFBFD"
+    },
+    "decoration": "gradient"
+  },
+  "appearance": {
+    "default": "light"
+  },
+  "fonts": {
+    "family": "ZY Radiance",
+    "heading": {
+      "family": "ZY Radiance",
+      "source": "https://limewire.com/d/heqRV#KWGTKj3qQR",
+      "weight": 600
+    },
+    "weight": 400,
+    "body": {
+      "weight": 400,
+      "source": "https://limewire.com/d/heqRV#KWGTKj3qQR",
+      "family": "ZY Radiance"
+    }
+  },
+  "styling": {
+    "latex": true
+  },
+  "thumbnails": {
+    "fonts": {
+      "family": "ZY Radiance"
+    }
+  },
+  "api": {
+    "playground": {
+      "display": "interactive"
     }
   }
 }
